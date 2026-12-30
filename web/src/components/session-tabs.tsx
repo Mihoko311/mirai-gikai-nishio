@@ -154,12 +154,12 @@ export function SessionTabs({
                           <p>答弁要旨: {x.answer_summary}</p>
                         ) : (
                           <p className="note">
-                            通告一覧に基づく質問項目です。答弁要旨は公式資料で確認できるまで掲載しません。
+                            答弁要旨は議会だよりに掲載済みですが、目視転記が済むまで掲載しません（未公表ではありません）。
                           </p>
                         )}
                         <p>
                           <a href={x.source_url}>
-                            {x.member_name}議員の一般質問通告一覧（公式・外部リンク）
+                            {x.member_name}議員の一般質問の公式資料（PDF・外部リンク）
                           </a>
                         </p>
                       </li>

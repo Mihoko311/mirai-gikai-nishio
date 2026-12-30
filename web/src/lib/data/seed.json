@@ -9,7 +9,7 @@
    "status": "held",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 1,
-   "summary": "2026年4月15日開催。議案等5件はすべて可決（議会だより第163号の審議結果）。議案番号は公式資料で未確認です。一般質問の質問者は公式資料から確認できませんでした。"
+   "summary": "2026年4月15日開催。議案等5件（議案第60〜64号）はすべて可決（賛成29・反対0）。一般質問の質問者は公式資料から確認できませんでした。"
   },
   {
    "id": "r8-may",
@@ -20,7 +20,7 @@
    "status": "held",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 2,
-   "summary": "2026年5月18日開催。議案等5件はすべて可決。うち庁舎解体工事の工事請負契約（賛成22・反対7）と、一色地区の産業廃棄物最終処分場等の建設に反対する意見書（賛成28・反対1）は賛否が分かれました。議案番号は公式資料で未確認です。"
+   "summary": "2026年5月18日開催。議案等5件（議案第65〜68号と意見書第1号）はすべて可決。うち庁舎解体工事の工事請負契約（議案第66号、賛成22・反対7）と、一色地区の産業廃棄物最終処分場等の建設に反対する意見書（意見書第1号、賛成28・反対1）は賛否が分かれました。"
   },
   {
    "id": "r8-jun",
@@ -42,139 +42,139 @@
    "status": "held",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 4,
-   "summary": "2026年8月28日から9月18日まで22日間。一般質問は8月31日・9月1日・2日に21人。議案23件はすべて可決、令和7年度決算9件はすべて認定、陳情1件は採択されました。議案番号は公式資料で未確認です。"
+   "summary": "2026年8月28日から9月18日まで22日間。一般質問は8月31日・9月1日・2日に21人。議案23件（議案第82〜104号）はすべて可決、令和7年度決算9件（認定第1〜9号）はすべて認定、陳情第19号は採択され、意見書第2号が可決されました。"
   },
   {
    "id": "r8-dec",
    "name": "令和8年12月定例会",
    "kind": "定例会",
    "starts_on": "2026-12-01",
-   "ends_on": null,
+   "ends_on": "2026-12-21",
    "status": "held",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/gikai/nittei/1004366.html",
    "sort_order": 5,
-   "summary": "議会だより第164号の予定では本会議12月1日開会、一般質問12月4日・9日、予備日12月23日。2026年12月23日時点で、提出議案一覧・審議結果・一般質問の質問者は公式サイトで確認できていません（結果は公式サイトで未公表として扱います）。確認でき次第、週次確認で追加します。"
+   "summary": "公式の会議等予定では本会議は12月1日・2日・3日・21日、委員会は12月8〜11日、予算決算委員会は12月15日でした。2026年12月30日時点で、提出議案一覧・審議結果・各議員の表決態度・一般質問の質問者は公式サイトで確認できていません（議会だより最新号は第164号で、12月定例会分は未掲載）。確認でき次第、週次確認で追加します。"
   },
   {
    "id": "r9-mar",
    "name": "令和9年3月定例会",
    "kind": "定例会",
-   "starts_on": null,
-   "ends_on": null,
+   "starts_on": "2027-02-25",
+   "ends_on": "2027-03-23",
    "status": "scheduled",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/697/r081216.pdf",
    "sort_order": 6,
-   "summary": "開催予定のみ。日程・議案は公式サイトで未公表です。"
+   "summary": "開催予定のみ。公式の令和8年度会議等日程表では本会議は2027年2月25日・26日、3月1日・2日・3日（予備日）・4日・23日とされています。議案は公式サイトで未公表です。"
   }
  ],
  "bills": [
   {
    "id": "nishio-r8-apr-01",
    "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第62号",
    "kind": "同意",
    "title": "西尾市固定資産評価員の選任の同意について（服部欣悟氏）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
    "id": "nishio-r8-apr-02",
    "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第60号",
    "kind": "承認",
    "title": "専決処分の承認について（西尾市市税条例の一部を改正する条例）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
    "id": "nishio-r8-apr-03",
    "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第63号",
    "kind": "議案",
    "title": "西尾市市税条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
    "id": "nishio-r8-apr-04",
    "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第64号",
    "kind": "議案",
    "title": "西尾市介護保険条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
    "id": "nishio-r8-apr-05",
    "session_id": "r8-apr",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第61号",
    "kind": "承認",
    "title": "専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
    "id": "nishio-r8-may-01",
    "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第65号",
    "kind": "議案",
    "title": "工事請負契約について（津波避難タワー建設工事）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
    "id": "nishio-r8-may-02",
    "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第66号",
    "kind": "議案",
    "title": "工事請負契約について（庁舎解体工事）",
    "result": "可決（賛成22・反対7）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
    "id": "nishio-r8-may-03",
    "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第67号",
    "kind": "議案",
    "title": "工事請負契約について（令和8年度焼却施設更新工事）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
    "id": "nishio-r8-may-04",
    "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第68号",
    "kind": "議案",
    "title": "財産の取得について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
    "id": "nishio-r8-may-05",
    "session_id": "r8-may",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "意見書第1号",
    "kind": "意見書",
    "title": "西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書",
    "result": "可決（賛成28・反対1）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
@@ -522,443 +522,531 @@
   {
    "id": "nishio-r8-sep-01",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第82号",
    "kind": "同意",
    "title": "西尾市教育委員会委員の任命の同意について（佐々木真哉氏）",
    "result": "可決（賛成28・反対0・欠席1）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 1
   },
   {
    "id": "nishio-r8-sep-02",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第83号",
    "kind": "議案",
    "title": "西尾市印鑑条例の一部を改正する条例の制定について",
    "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 2
   },
   {
    "id": "nishio-r8-sep-03",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第84号",
    "kind": "議案",
    "title": "西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 3
   },
   {
    "id": "nishio-r8-sep-04",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第85号",
    "kind": "議案",
    "title": "西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 4
   },
   {
    "id": "nishio-r8-sep-05",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第86号",
    "kind": "議案",
    "title": "西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について",
    "result": "可決（賛成27・反対2）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 5
   },
   {
    "id": "nishio-r8-sep-06",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第87号",
    "kind": "議案",
    "title": "西尾市児童クラブ保育料の条例の一部を改正する条例の制定について",
    "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 6
   },
   {
    "id": "nishio-r8-sep-07",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第88号",
    "kind": "議案",
    "title": "西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について",
    "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 7
   },
   {
    "id": "nishio-r8-sep-08",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第89号",
    "kind": "議案",
    "title": "西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 8
   },
   {
    "id": "nishio-r8-sep-09",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第90号",
    "kind": "議案",
    "title": "工事請負契約について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 9
   },
   {
    "id": "nishio-r8-sep-10",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第91号",
    "kind": "議案",
    "title": "工事請負契約の変更について",
    "result": "可決（賛成23・反対6）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 10
   },
   {
    "id": "nishio-r8-sep-11",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第92号",
    "kind": "議案",
    "title": "財産の取得について（備蓄食料・保存水及び防災資材）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 11
   },
   {
    "id": "nishio-r8-sep-12",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第93号",
    "kind": "議案",
    "title": "財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 12
   },
   {
    "id": "nishio-r8-sep-13",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第94号",
    "kind": "議案",
    "title": "財産の取得について（生涯学習センター用什器備品）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 13
   },
   {
    "id": "nishio-r8-sep-14",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第95号",
    "kind": "議案",
    "title": "財産の処分について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 14
   },
   {
    "id": "nishio-r8-sep-15",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第96号",
    "kind": "議案",
    "title": "和解について",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 15
   },
   {
    "id": "nishio-r8-sep-16",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第97号",
    "kind": "議案",
    "title": "令和7年度西尾市水道事業会計未処分利益剰余金の処分について",
    "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 16
   },
   {
    "id": "nishio-r8-sep-17",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第98号",
    "kind": "議案",
    "title": "令和7年度西尾市下水道事業会計未処分利益剰余金の処分について",
    "result": "可決（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 17
   },
   {
    "id": "nishio-r8-sep-18",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第99号",
    "kind": "議案",
    "title": "令和8年度西尾市一般会計補正予算（第3号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 18
   },
   {
    "id": "nishio-r8-sep-19",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第100号",
    "kind": "議案",
    "title": "令和8年度西尾市国民健康保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 19
   },
   {
    "id": "nishio-r8-sep-20",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第101号",
    "kind": "議案",
    "title": "令和8年度西尾市介護保険特別会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 20
   },
   {
    "id": "nishio-r8-sep-21",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第102号",
    "kind": "議案",
    "title": "令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 21
   },
   {
    "id": "nishio-r8-sep-22",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第103号",
    "kind": "議案",
    "title": "令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 22
   },
   {
    "id": "nishio-r8-sep-23",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "議案第104号",
    "kind": "議案",
    "title": "令和8年度西尾市病院事業会計補正予算（第2号）",
-   "result": "可決",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 23
   },
   {
    "id": "nishio-r8-sep-24",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第1号",
    "kind": "認定",
    "title": "令和7年度西尾市一般会計歳入歳出決算の認定について",
    "result": "認定（賛成23・反対6）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 24
   },
   {
    "id": "nishio-r8-sep-25",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第2号",
    "kind": "認定",
    "title": "令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について",
    "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 25
   },
   {
    "id": "nishio-r8-sep-26",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第3号",
    "kind": "認定",
    "title": "令和7年度西尾市介護保険特別会計歳入歳出決算の認定について",
    "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 26
   },
   {
    "id": "nishio-r8-sep-27",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第4号",
    "kind": "認定",
    "title": "令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について",
    "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 27
   },
   {
    "id": "nishio-r8-sep-28",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第5号",
    "kind": "認定",
    "title": "令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "認定（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 28
   },
   {
    "id": "nishio-r8-sep-29",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第6号",
    "kind": "認定",
    "title": "令和7年度西尾市病院事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "認定（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 29
   },
   {
    "id": "nishio-r8-sep-30",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第7号",
    "kind": "認定",
    "title": "令和7年度西尾市水道事業会計決算の認定について",
    "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 30
   },
   {
    "id": "nishio-r8-sep-31",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第8号",
    "kind": "認定",
    "title": "令和7年度西尾市下水道事業会計決算の認定について",
    "result": "認定（賛成26・反対3）",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 31
   },
   {
    "id": "nishio-r8-sep-32",
    "session_id": "r8-sep",
-   "number_label": "議案番号は公式資料で未確認",
+   "number_label": "認定第9号",
    "kind": "認定",
    "title": "令和7年度西尾市渡船事業会計決算の認定について",
-   "result": "認定",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "認定（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 32
   },
   {
    "id": "nishio-r8-sep-33",
    "session_id": "r8-sep",
-   "number_label": "陳情番号は公式資料で未確認",
+   "number_label": "陳情第19号",
    "kind": "陳情",
    "title": "「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書",
-   "result": "採択",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
+   "result": "採択（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
    "source_is_pdf": true,
    "sort_order": 33
+  },
+  {
+   "id": "nishio-r8-sep-34",
+   "session_id": "r8-sep",
+   "number_label": "意見書第2号",
+   "kind": "意見書",
+   "title": "「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+   "result": "可決（賛成29・反対0）",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf",
+   "source_is_pdf": true,
+   "sort_order": 34
   }
  ],
  "bill_contents": [
   {
    "bill_id": "nishio-r8-apr-01",
    "level": "normal",
-   "summary": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案第62号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」（議案第62号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-apr-01",
+   "level": "detailed",
+   "summary": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第62号「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第62号「西尾市固定資産評価員の選任の同意について（服部欣悟氏）」は、可決（賛成29・反対0）となりました。議会だより第163号では、固定資産評価員に服部欣悟氏を選任することに同意したと掲載されています。投票者は29人で、全会一致でした。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
   },
   {
    "bill_id": "nishio-r8-apr-02",
    "level": "normal",
-   "summary": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案第60号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「専決処分の承認について（西尾市市税条例の一部を改正する条例）」（議案第60号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-apr-02",
+   "level": "detailed",
+   "summary": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第60号「専決処分の承認について（西尾市市税条例の一部を改正する条例）」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第60号「専決処分の承認について（西尾市市税条例の一部を改正する条例）」は、可決（賛成29・反対0）となりました。投票者は29人で、全会一致でした。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
   },
   {
    "bill_id": "nishio-r8-apr-03",
    "level": "normal",
-   "summary": "「西尾市市税条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市市税条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「西尾市市税条例の一部を改正する条例の制定について」（議案第63号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市市税条例の一部を改正する条例の制定について」（議案第63号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-apr-03",
+   "level": "detailed",
+   "summary": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第63号「西尾市市税条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第63号「西尾市市税条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。投票者は29人で、全会一致でした。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
   },
   {
    "bill_id": "nishio-r8-apr-04",
    "level": "normal",
-   "summary": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案第64号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市介護保険条例の一部を改正する条例の制定について」（議案第64号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-apr-04",
+   "level": "detailed",
+   "summary": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第64号「西尾市介護保険条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第64号「西尾市介護保険条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。投票者は29人で、全会一致でした。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
   },
   {
    "bill_id": "nishio-r8-apr-05",
    "level": "normal",
-   "summary": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案第61号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」（議案第61号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-apr-05",
+   "level": "detailed",
+   "summary": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第61号「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年4月臨時会（2026年4月15日開催）で審議された議案第61号「専決処分の承認について（西尾市国民健康保険税条例の一部を改正する条例）」は、可決（賛成29・反対0）となりました。投票者は29人で、全会一致でした。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/202604152.pdf"
   },
   {
    "bill_id": "nishio-r8-may-01",
    "level": "normal",
-   "summary": "「工事請負契約について（津波避難タワー建設工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（津波避難タワー建設工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「工事請負契約について（津波避難タワー建設工事）」（議案第65号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「工事請負契約について（津波避難タワー建設工事）」（議案第65号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-may-01",
+   "level": "detailed",
+   "summary": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第65号「工事請負契約について（津波避難タワー建設工事）」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第65号「工事請負契約について（津波避難タワー建設工事）」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
   },
   {
    "bill_id": "nishio-r8-may-02",
    "level": "normal",
-   "summary": "「工事請負契約について（庁舎解体工事）」（議案番号は公式資料で未確認）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（庁舎解体工事）」（議案番号は公式資料で未確認）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「工事請負契約について（庁舎解体工事）」（議案第66号）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「工事請負契約について（庁舎解体工事）」（議案第66号）は、可決（賛成22・反対7）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-may-02",
+   "level": "detailed",
+   "summary": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第66号「工事請負契約について（庁舎解体工事）」は、可決（賛成22・反対7）となりました。",
+   "body": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第66号「工事請負契約について（庁舎解体工事）」は、可決（賛成22・反対7）となりました。賛否が分かれた案件で、議会だより第163号の「議員の賛否の分かれた議案等」にも掲載されています。反対は7人でした。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
   },
   {
    "bill_id": "nishio-r8-may-03",
    "level": "normal",
-   "summary": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案第67号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「工事請負契約について（令和8年度焼却施設更新工事）」（議案第67号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-may-03",
+   "level": "detailed",
+   "summary": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第67号「工事請負契約について（令和8年度焼却施設更新工事）」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第67号「工事請負契約について（令和8年度焼却施設更新工事）」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
   },
   {
    "bill_id": "nishio-r8-may-04",
    "level": "normal",
-   "summary": "「財産の取得について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「財産の取得について」（議案第68号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「財産の取得について」（議案第68号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-may-04",
+   "level": "detailed",
+   "summary": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第68号「財産の取得について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年5月臨時会（2026年5月18日開催）で審議された議案第68号「財産の取得について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
   },
   {
    "bill_id": "nishio-r8-may-05",
    "level": "normal",
-   "summary": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（議案番号は公式資料で未確認）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（議案番号は公式資料で未確認）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf"
+   "summary": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（意見書第1号）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」（意見書第1号）は、可決（賛成28・反対1）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-may-05",
+   "level": "detailed",
+   "summary": "令和8年5月臨時会（2026年5月18日開催）で審議された意見書第1号「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」は、可決（賛成28・反対1）となりました。",
+   "body": "令和8年5月臨時会（2026年5月18日開催）で審議された意見書第1号「西尾市一色地区の産業廃棄物最終処分場等の建設に反対する意見書」は、可決（賛成28・反対1）となりました。一色地区の産業廃棄物最終処分場等の建設に反対する意見書で、反対は1人でした。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260529.pdf"
   },
   {
    "bill_id": "nishio-r8-jun-01",
    "level": "normal",
    "summary": "「人権擁護委員の推薦について」（諮問第1号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
    "body": "「人権擁護委員の推薦について」（諮問第1号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-jun-01",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された諮問第1号「人権擁護委員の推薦について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された諮問第1号「人権擁護委員の推薦について」は、可決（賛成29・反対0）となりました。議会だより第163号では、人権擁護委員に岩瀬茂樹氏、梅田稔氏、杉本康子氏、中野裕子氏の4人を推薦することに同意したと掲載されています。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
@@ -969,10 +1057,24 @@
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
+   "bill_id": "nishio-r8-jun-02",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第69号「西尾市公平委員会委員の選任の同意について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第69号「西尾市公平委員会委員の選任の同意について」は、可決（賛成29・反対0）となりました。議会だより第163号では、公平委員会委員に名倉洋氏を選任することに同意したと掲載されています。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
    "bill_id": "nishio-r8-jun-03",
    "level": "normal",
    "summary": "「西尾市農業委員会委員の任命の同意について」（議案第70号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
    "body": "「西尾市農業委員会委員の任命の同意について」（議案第70号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-jun-03",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第70号「西尾市農業委員会委員の任命の同意について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第70号「西尾市農業委員会委員の任命の同意について」は、可決（賛成29・反対0）となりました。議会だより第163号では、農業委員会委員18人の選任に同意したと掲載されています。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
@@ -983,10 +1085,24 @@
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
+   "bill_id": "nishio-r8-jun-04",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第71号「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第71号「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
    "bill_id": "nishio-r8-jun-05",
    "level": "normal",
    "summary": "「西尾市附属機関に関する条例の一部を改正する条例の制定について」（議案第72号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
    "body": "「西尾市附属機関に関する条例の一部を改正する条例の制定について」（議案第72号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-jun-05",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第72号「西尾市附属機関に関する条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第72号「西尾市附属機関に関する条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
@@ -997,10 +1113,24 @@
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
+   "bill_id": "nishio-r8-jun-06",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第73号「西尾市使用料及び手数料条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第73号「西尾市使用料及び手数料条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
    "bill_id": "nishio-r8-jun-07",
    "level": "normal",
    "summary": "「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第74号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
    "body": "「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」（議案第74号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-jun-07",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第74号「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」は、可決（賛成27・反対2）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第74号「西尾市総合福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について」は、可決（賛成27・反対2）となりました。賛否が分かれた案件で、反対は2人でした。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
@@ -1011,6 +1141,13 @@
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
+   "bill_id": "nishio-r8-jun-08",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第75号「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第75号「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
    "bill_id": "nishio-r8-jun-09",
    "level": "normal",
    "summary": "「西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について」（議案第76号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
@@ -1018,10 +1155,24 @@
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
+   "bill_id": "nishio-r8-jun-09",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第76号「西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第76号「西尾市津波避難施設の設置及び管理に関する条例の一部を改正する条例の制定について」は、可決（賛成29・反対0）となりました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
    "bill_id": "nishio-r8-jun-10",
    "level": "normal",
    "summary": "「損害賠償の額の決定について」（議案第77号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
    "body": "「損害賠償の額の決定について」（議案第77号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-jun-10",
+   "level": "detailed",
+   "summary": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第77号「損害賠償の額の決定について」は、可決（賛成29・反対0）となりました。",
+   "body": "令和8年6月定例会（2026年6月2日〜24日）で審議された議案第77号「損害賠償の額の決定について」は、可決（賛成29・反対0）となりました。損害賠償の額を決定する議案で、全会一致で可決されました。議長は採決に加わらないため、投票者は通常29人です。議案名・議決結果・各議員の表決態度は西尾市議会公式サイトの「各議員の表決態度」PDFと議会だよりで確認できます。公式資料に載っていない質疑・答弁の内容は推測で書いていません。",
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260624.pdf"
   },
   {
@@ -1174,233 +1325,240 @@
   {
    "bill_id": "nishio-r8-sep-01",
    "level": "normal",
-   "summary": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案番号は公式資料で未確認）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案番号は公式資料で未確認）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案第82号）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市教育委員会委員の任命の同意について（佐々木真哉氏）」（議案第82号）は、可決（賛成28・反対0・欠席1）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-02",
    "level": "normal",
-   "summary": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案第83号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市印鑑条例の一部を改正する条例の制定について」（議案第83号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-03",
    "level": "normal",
-   "summary": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第84号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について」（議案第84号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-04",
    "level": "normal",
-   "summary": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案第85号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市職員の特殊勤務手当に関する条例の一部を改正する条例の制定について」（議案第85号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-05",
    "level": "normal",
-   "summary": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案第86号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市母子家庭等医療費の支給に関する条例等の一部を改正する条例の制定について」（議案第86号）は、可決（賛成27・反対2）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-06",
    "level": "normal",
-   "summary": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案第87号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市児童クラブ保育料の条例の一部を改正する条例の制定について」（議案第87号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-07",
    "level": "normal",
-   "summary": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案第88号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市精神障害者医療費の支給に関する条例の一部を改正する条例の制定について」（議案第88号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-08",
    "level": "normal",
-   "summary": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案第89号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「西尾市消防団員等公務災害補償条例の一部を改正する条例の制定について」（議案第89号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-09",
    "level": "normal",
-   "summary": "「工事請負契約について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「工事請負契約について」（議案第90号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「工事請負契約について」（議案第90号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-10",
    "level": "normal",
-   "summary": "「工事請負契約の変更について」（議案番号は公式資料で未確認）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「工事請負契約の変更について」（議案番号は公式資料で未確認）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「工事請負契約の変更について」（議案第91号）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「工事請負契約の変更について」（議案第91号）は、可決（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-11",
    "level": "normal",
-   "summary": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案第92号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「財産の取得について（備蓄食料・保存水及び防災資材）」（議案第92号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-12",
    "level": "normal",
-   "summary": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案第93号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「財産の取得について（吉良中学校図書室用書架及び職員室用収納庫等）」（議案第93号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-13",
    "level": "normal",
-   "summary": "「財産の取得について（生涯学習センター用什器備品）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の取得について（生涯学習センター用什器備品）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「財産の取得について（生涯学習センター用什器備品）」（議案第94号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「財産の取得について（生涯学習センター用什器備品）」（議案第94号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-14",
    "level": "normal",
-   "summary": "「財産の処分について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「財産の処分について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「財産の処分について」（議案第95号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「財産の処分について」（議案第95号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-15",
    "level": "normal",
-   "summary": "「和解について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「和解について」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「和解について」（議案第96号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「和解について」（議案第96号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-16",
    "level": "normal",
-   "summary": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案第97号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市水道事業会計未処分利益剰余金の処分について」（議案第97号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-17",
    "level": "normal",
-   "summary": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案番号は公式資料で未確認）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案第98号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市下水道事業会計未処分利益剰余金の処分について」（議案第98号）は、可決（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-18",
    "level": "normal",
-   "summary": "「令和8年度西尾市一般会計補正予算（第3号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市一般会計補正予算（第3号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市一般会計補正予算（第3号）」（議案第99号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市一般会計補正予算（第3号）」（議案第99号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-19",
    "level": "normal",
-   "summary": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案第100号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市国民健康保険特別会計補正予算（第2号）」（議案第100号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-20",
    "level": "normal",
-   "summary": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案第101号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市介護保険特別会計補正予算（第2号）」（議案第101号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-21",
    "level": "normal",
-   "summary": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案第102号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市後期高齢者医療特別会計補正予算（第1号）」（議案第102号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-22",
    "level": "normal",
-   "summary": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案第103号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市佐久島診療所事業特別会計補正予算（第1号）」（議案第103号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-23",
    "level": "normal",
-   "summary": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案番号は公式資料で未確認）は、可決となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案第104号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和8年度西尾市病院事業会計補正予算（第2号）」（議案第104号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-24",
    "level": "normal",
-   "summary": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市一般会計歳入歳出決算の認定について」（認定第1号）は、認定（賛成23・反対6）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-25",
    "level": "normal",
-   "summary": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市国民健康保険特別会計歳入歳出決算の認定について」（認定第2号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-26",
    "level": "normal",
-   "summary": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（認定第3号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市介護保険特別会計歳入歳出決算の認定について」（認定第3号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-27",
    "level": "normal",
-   "summary": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第4号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市後期高齢者医療特別会計歳入歳出決算の認定について」（認定第4号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-28",
    "level": "normal",
-   "summary": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（認定第5号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市佐久島診療所事業特別会計歳入歳出決算の認定について」（認定第5号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-29",
    "level": "normal",
-   "summary": "「令和7年度西尾市病院事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市病院事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市病院事業会計決算の認定について」（認定第6号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市病院事業会計決算の認定について」（認定第6号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-30",
    "level": "normal",
-   "summary": "「令和7年度西尾市水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市水道事業会計決算の認定について」（認定第7号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市水道事業会計決算の認定について」（認定第7号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-31",
    "level": "normal",
-   "summary": "「令和7年度西尾市下水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市下水道事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市下水道事業会計決算の認定について」（認定第8号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市下水道事業会計決算の認定について」（認定第8号）は、認定（賛成26・反対3）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-32",
    "level": "normal",
-   "summary": "「令和7年度西尾市渡船事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「令和7年度西尾市渡船事業会計決算の認定について」（議案番号は公式資料で未確認）は、認定となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「令和7年度西尾市渡船事業会計決算の認定について」（認定第9号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「令和7年度西尾市渡船事業会計決算の認定について」（認定第9号）は、認定（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   },
   {
    "bill_id": "nishio-r8-sep-33",
    "level": "normal",
-   "summary": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情番号は公式資料で未確認）は、採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "body": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情番号は公式資料で未確認）は、採択となりました。公式資料（西尾市議会公式サイトの議会だより・各議員の表決態度）に基づきます。",
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "summary": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第19号）は、採択（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「「新たな定数改善計画」の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める陳情書」（陳情第19号）は、採択（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
+  },
+  {
+   "bill_id": "nishio-r8-sep-34",
+   "level": "normal",
+   "summary": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第2号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "body": "「「新たな『定数改善計画』の確実な実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書」（意見書第2号）は、可決（賛成29・反対0）となりました。公式資料（西尾市議会公式サイトの各議員の表決態度・議会だより）に基づきます。",
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/369/20260918.pdf"
   }
  ],
  "general_questions": [
@@ -1411,7 +1569,7 @@
    "topics": [
     "これからの選挙に求めること"
    ],
-   "answer_summary": null,
+   "answer_summary": "期日前投票所の増設については、他市の実施状況や地区別の期日前投票率を踏まえ、商業施設なども含めて設置場所を検討し、可能な限り早急に進めていくとした。投票時間の繰上げは、公職選挙法の「特別の事情」という限定要件や選挙権の重みを考慮すれば慎重な判断が必要であり、まずは期日前投票所の増設と開票事務機器の増設を進め、その実績を見極めつつ継続して検討していくと述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 1
@@ -1425,7 +1583,7 @@
     "鳥獣害対策の強化を",
     "通学路の草刈り"
    ],
-   "answer_summary": null,
+   "answer_summary": "不用となった消防車両等については、今後、官公庁オークションを積極的に活用し、持続可能な行財政運営に努めるとした。箱わなは猟友会員の意見を伺い国費事業等の財源を活用して令和9年度に増設できるよう調整し、猟友会への捕獲業務委託は他自治体の先進事例を調査しながら段階的に研究を進めると答えた。通学路の危険箇所については、今後、学校や教育委員会から道路管理者へ通報していくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 2
@@ -1438,7 +1596,7 @@
     "持続可能な市民病院であり続けるために",
     "自主設計の促進を"
    ],
-   "answer_summary": null,
+   "answer_summary": "市民病院は令和7年度、急性期の病床稼働率が6.93ポイント、病院全体で7.1ポイント上昇し、令和8年6月の診療報酬改定により令和8年度は概算で2億円以上の増収が予想されるとした。医師補充により令和7年度には約1億9,000万円の入院収益が生じ、仮に直営でなくなった場合の退職金は約30億円、同規模の病院を建て替える場合は少なくとも400億円が必要になると答えた。自主設計は令和7年度19件で、外部委託した場合は約3,300万円に相当し、自主設計できるものはなるべく自主設計で対応していくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 3
@@ -1446,12 +1604,12 @@
   {
    "session_id": "r8-jun",
    "member_name": "山市志保",
-   "faction": "いのちの党西尾",
+   "faction": "れいわ新選組西尾",
    "topics": [
     "有機フッ素化合物（PFAS）について",
     "要支援家庭に対する本当に必要な支援の実現を"
    ],
-   "answer_summary": null,
+   "answer_summary": "PFASについては、配水系統ごとの水質検査で国の基準値を大幅に下回る安全な結果が続いているため、現段階では国土交通省の対応マニュアルに基づく検査で対応し、基準値を超えるおそれが生じた場合には速やかに専門的な評価を行い対策の強化を柔軟に行うとした。ひとり親家庭等日常生活支援事業の利用実績は令和6年度が3世帯、7年度が2世帯で、対象家庭が限られていることが要因の一つであり、ひとり親世帯の全数把握の必要はないと考えていると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 4
@@ -1463,7 +1621,7 @@
    "topics": [
     "多文化共生時代における町内会機能の再構築を"
    ],
-   "answer_summary": null,
+   "answer_summary": "外国人住民については、ごみ出しや騒音トラブルの相談がある一方、町内会の役員・班長を担うケースも増加しているとした。災害時の公助は機能するが大規模災害時には即時対応が困難な場合もあり、平時からの近隣の助け合いと消防団・地元企業等との連携が重要だと述べた。4月から転入時の「生活オリエンテーション」を開始し6カ国語のごみ分別案内も整備しており、回覧板は当面、紙とデジタルを併用する運用が適しているとし、来年度「多文化共生キーパーソン登録制度」の創設に注力していくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 5
@@ -1475,7 +1633,7 @@
    "topics": [
     "本市の学校給食の提供方式の在り方について"
    ],
-   "answer_summary": null,
+   "answer_summary": "地産地消の推進は給食提供方式の違いに関係なく重要な取組であり、答申ではセンター方式の場合、食数が多く対応できる業者が限られるため中小納入業者の参入機会の確保は容易ではないと評価しているとした。地元中小事業者の参入環境については、できるだけ早く情報を提供し対応期間を十分に設けることで、複数業者による共同納入の組合化や事業規模の拡大などの検討が可能になると述べた。保護者説明会等の意見は「学校給食運営協議会」に報告し基本方針策定の参考とし、市のホームページなどで公表したいとし、土曜日・日曜日の説明会開催も前向きに検討していくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 6
@@ -1487,7 +1645,7 @@
    "topics": [
     "農業用排水機場の運転と管理について"
    ],
-   "answer_summary": null,
+   "answer_summary": "市内の農業用排水機場は県内最多数の75カ所で134基の排水ポンプが整備され、現在17カ所で更新や長寿命化対策整備を県が実施しているとした。運転管理は142名の運転管理員によって運行しているが確保が課題であり、地域に不可欠な防災施設として積極的な紹介をお願いし、世代交代の際には前任者と後任者の契約期間を重複させて知識と経験の継承を図ると答えた。原油価格の高騰や重油の供給不安については、石油商業組合などと情報交換を密に行い、重油必要量の確保に努めるとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 7
@@ -1500,7 +1658,7 @@
     "公道の路側帯等の草刈り",
     "市LINE公式アカウントの通報システム"
    ],
-   "answer_summary": null,
+   "answer_summary": "草刈りの予算配分は利用者の安全確保を最優先し、交通量が多く見通しの悪い幹線道路等を優先順位の上位とし、道路パトロール班が巡回して緊急性の高い案件はその都度優先的に対応しているとした。環境整備班は令和8年度から人員を8人から12人の3班に強化し、7年度実績は上泥・草木の回収654件、草刈り等255件であった。市LINE公式アカウントの通報は現在7種類で7年度の通報件数は699件、改善率は約75％であり、ホームページの該当ページへ直接リンクする仕組みを整えると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 8
@@ -1513,7 +1671,7 @@
     "消防団員確保に向けた新たな支援制度と地域防災力の維持について",
     "三ヶ根山スカイラインの新たな利活用とサイクルツーリズムの推進"
    ],
-   "answer_summary": null,
+   "answer_summary": "サイクリストへ周遊マップの配布等を行い自転車ならではの「寄り道」を促していくとし、三ヶ根山スカイラインのモデルイベントは課題も多くあるが民間主導での実施を念頭に協力していくとした。消防団大学生等活動認証制度は令和2年度、4年度、5年度、8年度に各1人、合計4人に交付しており、市職員採用でも総合的な判断材料の一つとして活用していると答えた。消防団活動に協力する企業への独自の表彰制度創設に向け検討を進めるとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 9
@@ -1527,7 +1685,7 @@
     "外国人住民増加に伴う税・保険制度及び地域課題について",
     "その他の質問：町内会解散後の市の対応について"
    ],
-   "answer_summary": null,
+   "answer_summary": "国民健康保険税の滞納額は約2億4,576万円・1万3,692件、市民税の滞納額は約1億8,244万円・1万552件で、国保税滞納者1,883人のうち外国人は39.3％の740人・約7,747万円、普通徴収市民税は3,060人のうち外国人は約54.9％の1,680人・約8,033万円とした。1月1日時点で西尾市に住所がある方は前年所得に対して課税され納税することになると答えた。障がい者生活支援給付金は令和8年度に減額分の4分の4、9年度は4分の3、10年度は4分の2、11年度は4分の1の段階的支給を前向きに検討し12年度以降は考えておらず、障害者扶助料を改正前の基準に戻すことは考えていないとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 10
@@ -1541,7 +1699,7 @@
     "にしおマラソンの具体的な財源縮減策の提示を",
     "その他の質問：適切な人材配置と人事評価を・意欲・能力ある職員が報われる制度にすべきでは"
    ],
-   "answer_summary": null,
+   "answer_summary": "にしおマラソンについては一般財源の実質負担額を5千万円以内に抑える方針で、参加料値上げ、ふるさと納税などで収入を増やすとともに委託業務内容を見直すとした。公共施設マネジメントシステムには施設当初の財源内訳や借入金額、元利金償還額、起債の交付税措置などを管理する機能がなく、システムの整備や活用が不十分なところがあるのでしっかり取り組んでいくと答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 11
@@ -1554,7 +1712,7 @@
     "多世代が交流できる地域の居場所づくりの推進は",
     "地域とともにある学校づくりを"
    ],
-   "answer_summary": null,
+   "answer_summary": "高齢者の単身世帯や共働き家族が増加し地域のつながりも薄れているため孤独・孤立化のリスクが高まっており、子どもにとっても家庭や学校以外に大人が見守り安心して過ごせる居場所が必要だとした。居場所づくりでは高齢者が支える側として地域の子どもたちを見守るなど相互見守りや助け合いの強化につなげ、昔遊びの伝承や中高生の職場体験の受入れなどを計画し多世代交流を進めたいと述べた。コミュニティ・スクールは令和5年度に一色南部小学校に導入し、本年度は寺津、室場、津平、吉田、東幡豆の5小学校が導入校となり、令和11年度までに全35校へ拡大する予定とした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 12
@@ -1567,7 +1725,7 @@
     "西尾郵便局南北に広がる市街化区域の都市基盤整備について",
     "市営住宅での孤独死後の残留物処理は"
    ],
-   "answer_summary": null,
+   "answer_summary": "市営住宅の残留物処理については、令和3年度に亡くなられた入居者で連帯保証人も既に亡くなられていたため相続人調査等の手続きに相当の時間を要している案件が1件あるとした。孤独死に関する市独自の条例は、財産権や相続権といった法的な判断を要する事案であり法的整合性を損なう懸念があるため、現在のところ制定することは考えていないと答えた。排水路清掃の主体が曖昧な箇所は地域の合意形成の下で主体的に決定されるべきもので、市が主体的に調整や改善を進めることは考えていないとし、都市計画税は都市計画事業や土地区画整理事業等に充てる目的税として貴重な財源となっていると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 13
@@ -1580,7 +1738,7 @@
     "公的責任を果たせる市民病院に",
     "西尾駅駐輪場の整備・拡充を"
    ],
-   "answer_summary": null,
+   "answer_summary": "市民病院は令和7年度、全ての月で医業収益が前年同月を上回り、救急車の搬入台数も高度放射線治療も大きく伸び、急性期病床の稼働率は今年2月は95.6％と過去にない数値となったとした。経営形態の見直しについては全ての方式を排除せず最適な形を検討し、地域の拠点病院として今後さらに急性期医療に注力していきたいと述べた。西尾駅駐輪場については高架下の駅エレベーター南側のスペースの活用を名鉄に打診しており、駅東駐輪場は駐輪ラックの間隔拡大は困難であるが案内表示の改善を図っていると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 14
@@ -1593,7 +1751,7 @@
     "不用品の販売で新たな財源確保を",
     "建設コンサル入札・工事最低制限価格の設定について"
    ],
-   "answer_summary": null,
+   "answer_summary": "不用品販売へのメルカリShops導入については、事務負担、費用対効果、既存制度との棲み分けなど整理すべき課題もあるが、先行自治体の運用実績を研究し、導入の可能性について前向きに検討するとした。建設コンサルの最低制限価格については、今後の入札結果等を踏まえて、必要に応じて調査・検討をすると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 15
@@ -1606,7 +1764,7 @@
     "ネーミングライツ等を活用した歳入確保と地域活性化を",
     "民間的視点の習得・課題解決力の向上を目指した市政経営に向けて"
    ],
-   "answer_summary": null,
+   "answer_summary": "ネーミングライツについては、広域ごみ処理施設の供用開始を見据え、施設の特性や想定されるネーミングライツ料等を総合的に勘案の上、導入の可能性を検討するとした。大手門広場への企業協賛については、資金面での支援や施設の活用に地域の企業と連携できることは意義のあることと考え、協賛の機会や手法等を検討すると答えた。市職員の民間企業等への派遣や人事交流は組織全体の意識改革や市政経営の質の向上にもつながる有効な手段の一つであり、先進自治体の事例も参考にしながら積極的に進めていくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 16
@@ -1618,7 +1776,7 @@
    "topics": [
     "矢田わくわくこども園の運営と今後の保育行政の方向性"
    ],
-   "answer_summary": null,
+   "answer_summary": "矢田わくわくこども園では3歳未満児の受入れ開始とともに早朝保育を従前から30分早め7時から利用できるように拡充し、共働き世帯の子育て支援や女性の社会進出を後押しできたことが成果であるとした。公立保育園は全21園の多くが昭和40年代から50年代に設置された施設で計画的な老朽化対策が必要であり、「こども誰でも通園制度」や3歳未満児の受入れ拡充とセットで進める「育休退園制度」の段階的廃止など多様化するニーズにきめ細やかに対応する必要があると述べた。そのためには保育士の確保が欠かせないとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 17
@@ -1632,7 +1790,7 @@
     "健康マージャンを活用した介護予防の推進を",
     "不登校児童生徒への学校外での学習支援と成績評価の反映を"
    ],
-   "answer_summary": null,
+   "answer_summary": "共同親権下で父母間に対立がある場合、学校は児童生徒の最善の利益及び安全確保を最優先に、子供の思い、父母双方の意向や合意状況に配慮し、関係機関等とも連携を取りながら対応するとした。不登校児童生徒へのオンラインによる学習支援も選択肢の一つであり、評価対象については教務主任会などの場で改めて周知していくと答えた。健康マージャンイベントの運営形式は、勝敗に応じた賞金や換金性のある景品を提供しないこと、会場内での飲酒・喫煙を行わないこと等であり、実費相当分を会費として徴収することは適切な運営と考えると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 18
@@ -1645,7 +1803,7 @@
     "西尾市の漁業・水産業は",
     "沿岸部の環境保全と安全を"
    ],
-   "answer_summary": null,
+   "answer_summary": "一色町生田地区の産業廃棄物最終処分場問題については、平成25年に計画が示されてから13年が経過し、現在までに設置に向けた具体的な申請手続は行われておらず、市は当初の産廃処分場建設計画の「白紙撤回」を求め今後も強く求めていくとした。県の下水処理施設の栄養塩管理運転により良質なノリの長期間出荷や1日1隻当たりアサリ漁獲量の増加傾向などの成果が得られていると述べた。三河湾の水質改善には県主導の広域的な取組が重要であり、沿岸市町と連携して協議体制の整備を県へ働きかけ、アサリ水揚げ量の回復に向け市独自の協議会設置を検討すると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 19
@@ -1659,7 +1817,7 @@
     "水資源の安定確保と渇水対策は",
     "子どもを守る暑さ対策は"
    ],
-   "answer_summary": null,
+   "answer_summary": "令和7年の熱中症搬送者では自宅などの住居が47件で最も多く、屋内が37件、屋外が10件と屋内での発生が多く、過去3年間で高齢者は全体の約半数を占めているとした。市内35校全てに1台以上のWBGT測定器を配置し、特別教室及び給食室の空調設備は35校中21校で整備が完了しており令和9年度までに全校整備を完了する計画で、体育館の空調設備も8年度から順次整備し10年度までの完了を目指していると答えた。渇水時には浄水場や配水池が満水の場合でも安全に給水を維持できる時間は約12時間程度であり、水の安定供給が重要な課題となっていると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/163gikaidayori.pdf",
    "sort_order": 20
@@ -1671,7 +1829,7 @@
    "topics": [
     "令和12年供用開始予定の新たな広域ごみ処理施設における発電"
    ],
-   "answer_summary": null,
+   "answer_summary": "新たな広域ごみ処理施設では年間約4万6千MWhの発電を見込み、クリーンセンター敷地の施設内で約8千MWh、隣接するホワイトウェイブ21へ約2千MWhを予定しており、残る余剰電力で本市の全ての公共施設の電力を賄うことも可能とした。全ての電力調達を再生可能エネルギーに切り替えることで電気使用に由来する排出量を実質ゼロとすることができ、温室効果ガス排出量は2030年度に2013年度比で50％削減する目標の達成を見込むことが可能となると述べた。電力調達については脱炭素化や財務健全化などのメリットを生かし、本市にふさわしい電力調達の在り方を検討していくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 1
@@ -1686,7 +1844,7 @@
     "実のある支援につながる障害者福祉に",
     "その他の質問：酷暑でも子どもたちが安心して過ごせる工夫を"
    ],
-   "answer_summary": null,
+   "answer_summary": "給食費を市へ納入する際は、給食費納入明細書に金額のほかに納入者数と未納者数が記載され、金融機関から納入金額が記載された納入済通知が届くとし、着服したお金に対する利子に相当する遅延損害金の請求は法理論上、正当なものであると答えた。5歳児健診は軽度発達障害などの発達上の課題を早期に発見し個々の特性に合わせた適切な支援につなげることができ、発達支援の必要性や小学校入学時の支援をスムーズに行うメリット等を保護者に理解してもらい受診につなげたいとした。障害者福祉の不公平さについては、不公平とは考えていないが、サービスの提供にある程度の偏りがあることも否めないと述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 2
@@ -1699,7 +1857,7 @@
     "下水道資源循環の推進と職員の人材育成を",
     "消防庁舎の老朽化対策と消防職員の適正な人員体制について"
    ],
-   "answer_summary": null,
+   "answer_summary": "消防本部・消防署庁舎は令和5年度から7年度の3年間で大規模改修を完了し、西分署は11年度の新庁舎運用開始に向け基本設計を進めており、その他の消防庁舎は西尾市公共施設長寿命化計画に基づき順次、事業化を進めていくとした。救急需要の増加に対しては、市民の安心・安全を確保するため、引き続き適正な人員確保と業務の効率化に取り組むと答えた。矢作川浄化センターでは脱水汚泥の大部分を焼却し焼却灰をセメント原料などに利用し廃熱を利用した発電も行っており、専門的な資格や知識を人事評価に反映できるよう令和8年度に人事評価の項目を見直し9年度から新たな人事評価制度を運用するとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 3
@@ -1714,7 +1872,7 @@
     "災害廃棄物処理計画の実効性の確保へ",
     "その他の質問：スクールカウンセラー及びスクールソーシャルワーカーの人員や配置時間を増やす考えはないか"
    ],
-   "answer_summary": null,
+   "answer_summary": "知的障がいや精神障がいのみの紙おむつの支給は対象外としているが、支援を実施している自治体があるようなので、今後の参考にしていくとした。仮置場設置・運営訓練については、他自治体の先進事例などを参考に検討すると答えた。個人向け防犯用具購入補助制度については、市民の防犯意識の向上と犯罪被害の未然防止につながることが考えられるため、制度を作っていく方向で検討を進めていきたいとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 4
@@ -1726,7 +1884,7 @@
    "topics": [
     "介護保険サービス及び障害福祉サービス等の利用体制の強化を"
    ],
-   "answer_summary": null,
+   "answer_summary": "過去5年間で要介護認定の申請・認定件数は増加し、障害福祉サービス・障害児通所支援の受給者証交付件数も増加しているとした。令和7年度の要介護認定は平均35.3日で30日以内の認定割合は35％、令和8年4から5月の障害支援区分認定は平均72日、区分認定を要する方の受給者証交付は平均84日であり、申請集中等で遅れた事例があった一方、緊急時には認定期間を約3週間短縮した事例もあると答えた。介護認定調査員は平均的な配置人員に対し3名程度少なく、指定法人への委託化は今後の選択肢の一つであり、介護認定調査員支援システムは来年度からの導入に向けて検討し、調査員の増員やICTの導入なども含めた効果を見極めながら段階的に体制強化に取り組むとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 5
@@ -1738,7 +1896,7 @@
    "topics": [
     "空家等対策計画を機能させるために"
    ],
-   "answer_summary": null,
+   "answer_summary": "空き家バンクは民間市場で対応困難なニーズを補完する役割を担う一方、掲載事業者に中堅や大手企業が少ない点や市が求める掲載物件の意思共有不足が課題とした。令和8年度に実施する市内全域の現地調査では、建物の有無だけでなく潜在リスクや補修の必要性、周辺環境への影響などを多角的に把握し、敷地内のごみ、建物の傾斜や損壊状況も調査すると答えた。借地権付き空き家問題の官民連携案公募では民間事業者のノウハウを活用した買取りや権利調整のモデル構築に期待し、所有者の高齢化や複雑な権利関係など複合的な課題に対応するため庁内連携や専門機関と連携した体制の構築を進め、危険な空き家の改善件数などを主な指標として定期的に評価・検証を行うとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 6
@@ -1750,7 +1908,7 @@
    "topics": [
     "漁港のしゅんせつ・整備について"
    ],
-   "answer_summary": null,
+   "answer_summary": "市内8漁港の堆積状況を把握し漁船の安全航行と利便性確保を最優先に必要な箇所でしゅんせつを実施しており、今後の計画は市管理の衣崎漁港を令和9年度に、佐久島漁港西港を令和11年度に予定しているとした。県管理の2漁港については一色漁港は毎年継続的に実施し、西幡豆漁港は堆積状況を把握した上で県が計画的に実施していくと答えた。佐久島漁港東港では来年度のしゅんせつ実施を見据えた事前調査を今年度実施する予定で、現在、測量及び土壌調査の発注に向けた準備を進めており、しゅんせつの優先順位は土砂の堆積状況や水深の確保状況、漁協への聞き取りなどによる現場の要望や緊急性で判断しているとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 7
@@ -1763,7 +1921,7 @@
     "国民健康保険制度における保険者努力支援制度の課題について",
     "産前産後の支援体制の強化を"
    ],
-   "answer_summary": null,
+   "answer_summary": "産前産後の支援については、切れ目ない支援体制の充実を目指し、まず家事代行サービスを実施し、利用者の生の声を聴きサービスメニューについても的確に把握することで、さらなるサービスの充実に努めていくとした。保険者努力支援制度については、評価項目において各自治体の地域の実情が十分に考慮されていない側面があると認識していると述べた。国民健康保険への国庫負担金については、全国知事会が「令和9年度国の施策並びに予算に関する提案・要望」の中で保険者努力支援制度の適切な評価や国庫負担割合の引上げ等について提言を取りまとめ、国へ要望しているところであると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 8
@@ -1775,7 +1933,7 @@
    "topics": [
     "大規模災害時の人的受援体制の実効性は"
    ],
-   "answer_summary": null,
+   "answer_summary": "人的受援体制の強化については、職員の参集予測を見直し、各部署で受援が必要となる業務、必要人数、応援要請の方法などを整理し、本年度中に受援計画を策定し令和9年3月末までの完成を予定しているとした。本年度の研修では応援要請から受入れ、配置、管理までの一連の流れを確認し、ワークショップでは各課の役割分担や必要となる応援の内容、要請方法などを具体的に検討する予定であると答えた。災害対策本部事務局の訓練では人的支援を受け入れる訓練を実施し、明らかになった課題は策定中の受援計画に反映していきたいとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 9
@@ -1787,7 +1945,7 @@
    "topics": [
     "市民病院経営強化プランの進捗"
    ],
-   "answer_summary": null,
+   "answer_summary": "令和9年度までに常勤医師を9人増員する目標に対し5人増にとどまる要因は、全国的な医師不足、大学医局の人事動向や開業等による退職での相殺、医師本人の意思や意向の尊重による配置の難しさであるとした。脳神経内科医の確保が最大の課題であり、脳神経外科、産婦人科、小児科など医師が少なく需要が高い診療科での医師確保が困難であると答えた。手術支援ロボット導入による医師確保で泌尿器科が約2億2,500万円増収、放射線治療医の2人体制化で約4千万円増収となり、給与費対医業収益比率が目標の60％未満に対し令和7年度は73.81％と悪化している状況を非常に重く受け止め、最重要課題は「医師の確保」であるとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 10
@@ -1800,7 +1958,7 @@
     "スクラップヤード・資材置場等の実態と対応",
     "日本語教育が必要な児童生徒の増加に伴う教育環境と支援体制は"
    ],
-   "answer_summary": null,
+   "answer_summary": "日本語教育が必要な児童生徒は平成28年度の329人から令和8年度は933人となり、在籍者数に対する割合が最も高い学校は寺津中学校の16.4％、学年別では一色西部小学校2年生の30％で、今後も増加すると考えているとした。現在20人の日本語教育指導支援員を毎年2人ずつ増員したいと考えているが、目安や基準は定めていないと答えた。スクラップヤードは市への届出制度等がないため全体数は把握しておらず、相談・苦情は延べ12件（野焼きを含む悪臭5件、騒音4件、水質汚濁3件）で、生活環境に関する相談は環境保全課が窓口であり、現時点で具体的な実態把握調査を行う予定はないとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 11
@@ -1813,7 +1971,7 @@
     "第10期介護保険事業計画は",
     "上下水道の広域化と「ウォーターPPP」について"
    ],
-   "answer_summary": null,
+   "answer_summary": "第10期介護保険事業計画では、介護人材の確保に向け求職者と事業所のマッチング支援、介護の仕事のイメージアップ、採用活動における資金面の支援など効果的な支援策の具現化を策定委員会等で検討していくとし、グループホームや看護を含む小規模多機能型居宅介護の必要性が高いことから総合的な観点から整備方針を検討していくと答えた。上下水道の広域化については、計画の方向性と基本計画骨子の公表を目指しているとした。令和9年度以降の下水道事業の汚水管改築の交付金を受けるには「ウォーターPPP導入が決定済み」であることが要件となったため、本市においても導入に向けた検討を進めていく予定であり、管理やサービスにおけるデメリットなど懸念される問題点のあることは認識していると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 12
@@ -1825,7 +1983,7 @@
    "topics": [
     "地域猫・保護猫活動における行政の役割について"
    ],
-   "answer_summary": null,
+   "answer_summary": "TNR活動による不妊去勢手術は令和5年度が40件、6年度が67件、7年度が108件、8年度は7月末時点で46件、累計で261件となっているとした。本年、TNR活動を実施している7団体と意見交換会を実施し、主な課題は公益財団法人どうぶつ基金からのTNRチケットの交付枚数に制限があること、手術に協力してもらえる動物病院が少ないこと、日々の活動資金の確保であると答えた。佐久島については島民とボランティア団体との間に餌やりの在り方等について認識の違いが生じている状況であり、まずは相互理解を深めることが最優先であるとし、人と動物が共に安心して暮らせる良好な生活環境づくりに向けて関係機関や地域住民と連携し一体となって取り組んでいくことが大切であると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 13
@@ -1838,7 +1996,7 @@
     "北浜川周辺における整備方針は",
     "公共施設再配置における全体計画と地区別実行計画の在り方は"
    ],
-   "answer_summary": null,
+   "answer_summary": "公共施設の延べ床面積は令和7年度末で54万2,070.05㎡、計画策定時の54万399.93㎡に対し1,670.12㎡増で、進捗率はマイナス2.0％であり、削減目標を地区や期間に配分した実行計画は策定していないとした。北浜川の河川の環境維持は景観や防災の観点からも重要であり、地域住民の負担が過度にならないよう必要に応じて県に実態を伝え、より手厚い支援や適切な維持管理を働きかけていくと答えた。北浜川沿いのコミュニティ道路周辺については、みどり川ワーキングの提言を踏まえ、三條橋から四條橋の区間で地域の声を聞きながら整備内容の調査・検討を進めていくとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 14
@@ -1850,7 +2008,7 @@
    "topics": [
     "ごみの分別不良について"
    ],
-   "answer_summary": null,
+   "answer_summary": "ごみの分別不良の発生件数や相談件数は統計的に把握していないが、一部のごみステーションでは分別不良やルール違反、粗大ごみや処理困難物が不法投棄されているなどの状況を町内会等から寄せられる意見から把握しているとした。ステーション内に残されたごみの対応を町内会が担っている現状は大きな課題であると認識しており、定期的な注意喚起、啓発等を行っているが一部ではルール違反はなくなっておらず、引き続き市と町内会で連携しながら周知に努めると答えた。分別方法の啓発・周知はデジタルを活用した取組、紙媒体を活用した取組、市職員が直接出向く「出前講座」の主に3つの取組により行っているとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 15
@@ -1864,7 +2022,7 @@
     "都市公園の利用基準と条例の適正な運用について",
     "その他の質問：恵比寿海水浴場の適正な維持管理について"
    ],
-   "answer_summary": null,
+   "answer_summary": "平坂中学校の給食室のような新しい施設については、仮にセンター方式に移行する場合、移行時期を遅らせたり親子方式として活用するなど、状況に応じた最適な活用方法について検討していきたいとした。令和8年5月27日の矢作川西尾緑地の利用許可については、条例上の要件を満たしているにもかかわらず特定の宗教団体であることや礼拝行為であることを理由に一律で不許可とすることは法に基づく公正な行政運営を著しく損なうものと考えており、どのような団体からの申請であっても条例の規定に基づき公平かつ中立的な立場で厳正に審査していくと述べた。宗教活動は多岐にわたるため一律に判断せず、一般の公園利用に支障を及ぼすおそれがないと認める場合に限り許可していると答えた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 16
@@ -1876,7 +2034,7 @@
    "topics": [
     "市民に寄り添った墓地行政の推進を"
    ],
-   "answer_summary": null,
+   "answer_summary": "現在のところ市営墓地の新設は考えていないが、20年後、30年後の長期的な視点から、社会情勢の変化、市民ニーズの変化等を踏まえ、墓地行政の在り方を必要に応じ情報収集、分析を行うとした。お墓に関する市民ニーズの重要性は認識しているが、市営墓地の新設は市の施策や財政状況など総合的な判断が必要であると答えた。浄念塚墓地の所有者不明の墓碑577基については、合祀、供養を行うには所有者の特定などが必要で相当の労力と費用を要することが想定されるため、引き続き現在の管理方法による対応を取り、長期計画を策定する予定はないとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 17
@@ -1889,7 +2047,7 @@
     "業務量調査の成果とDX・生成AI等の利活用及び開庁時間の見直しは",
     "名古屋市が名乗りを挙げた中「副首都」指定に愛知県・本市の考えは"
    ],
-   "answer_summary": null,
+   "answer_summary": "業務量調査の結果は今後の本市の組織経営の基盤を強固にする極めて大きな成果であると認識しており、約1万千時間の業務時間を削減し6人工相当の効果を上げたとし、開庁時間の短縮により4月から6月までに1,334時間の削減、平均単価で約373万円の減額となったと答えた。今後のDX・生成AIの利活用では市民の問合せに応える「AIコンシェルジュ」の実現などを順次進めていき、閉庁後の出口については正面玄関や南玄関からも退庁できるよう9月補正に予算計上し年度内でなるべく早く対応を進めたいとした。「副首都」指定については、県任せにせずできる限りの連携を図り、本市のメリットの部分に効果が及ぶような形に向けて精一杯、知恵を絞っていきたいと述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 18
@@ -1902,7 +2060,7 @@
     "農業用排水路を守り、地域の防災力を高めるために",
     "その他の質問：農作物の盗難被害防止対策と農家への支援制度について"
    ],
-   "answer_summary": null,
+   "answer_summary": "農業用排水路は非農用地を含めた排水において重要な役割を果たしており、今後も防災面における重要性、公共性はさらに高まっていくものと考えているとした。農地が減少し主に宅地等の雨水排水先として利用されている農業用排水路については、市全体の防災に資する状況であることを踏まえ、かかる維持管理費用のうち応分の負担をしたいと考えていると答えた。市街化区域内の土地改良区所有の排水路は、市で雨水排水施設として移管を受け維持管理を行っていく方針で協議、検討をしており、負担額や負担割合といった金額算定など期間を要する事項が引き続き検討となっているが、今年度中を方針提示の目標時期と想定しているとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 19
@@ -1915,7 +2073,7 @@
     "地域経済の持続的発展に向けた事業者支援を",
     "持続可能な財政運営について"
    ],
-   "answer_summary": null,
+   "answer_summary": "名鉄蒲郡線への運行支援負担金は総額約43億円、運行期間15年の平均で年約2億8,600万円となり、令和8年度までの負担金約1億5千万円と比べ約1億3,600万円増額となるとした。広域ごみ処理施設整備は起債額150億円ほど、元利金償還の総額200億円ほどと見込み、市民病院建替は具体的な計画が定まっておらず、回答段階にないと答えた。未来共創補助金は2年間で31件・1,137万2千円、空き店舗等活用事業補助金は令和4年度から7年度までの累計で23件・5,211万6千円を交付しており、支援先のモニタリングについては未来共創拠点ニコラボが開設3年目で延べ1,400件以上の相談に対応しており、全てのモニタリングは実務的に難しいとした。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 20
@@ -1928,7 +2086,7 @@
     "道の駅にしお岡ノ山について",
     "国民健康保険税の収納率向上について"
    ],
-   "answer_summary": null,
+   "answer_summary": "道の駅にしお岡ノ山のチラシの置き方については、指定管理者と相談し、レイアウト変更を含めて検討するとした。施設利用時間を20時から18時までに短縮したままの状態としているのは、夜間の施設利用者が見込めないことから、現在も短縮した状態での運用が継続されているためであると答えた。国民健康保険税の前納制度については、近隣の西三河8市において導入を検討しているところはないため、本市の滞納状況や先進導入自治体の効果等を検証しながら導入について検討していくとし、資格を喪失した場合には納め過ぎた保険税の還付が発生し事務負担が増加すると想定すると述べた。",
    "notice_only": false,
    "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf",
    "sort_order": 21
@@ -2135,8 +2293,8 @@
    "seat_number": 29,
    "name": "中村眞一",
    "role": null,
-   "faction": null,
-   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/004/374/164gikaidayori.pdf"
+   "faction": "独立グループ志",
+   "source_url": "https://www.city.nishio.aichi.jp/gikai/shokai/1005910/1005929.html"
   },
   {
    "seat_number": 30,

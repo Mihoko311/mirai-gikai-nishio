@@ -52,7 +52,7 @@ export default async function HomePage() {
           ))}
         </ul>
         <p>
-          <a href="https://www.city.nishio.lg.jp/shigikai/kaigi/1014122/1017050/1017083.html">
+          <a href="https://www.city.nishio.aichi.jp/gikai/index.html">
             西尾市議会公式サイト（外部リンク）
           </a>
         </p>
